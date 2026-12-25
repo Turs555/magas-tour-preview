@@ -1,4 +1,4 @@
-const CACHE_NAME = 'magas-index-BGWb-ADm';
+const CACHE_NAME = 'magas-index-B_l3b4mX';
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
